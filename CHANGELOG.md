@@ -1,5 +1,30 @@
 ## Change Log
 
+### [2.0.0] - 14/12/2026
+
+Réécriture complète.
+
+- [ **➕** ] Rapport HTML autonome (Vue 3 + TypeScript) : plus de serveur web, plus de `tiny.exe`
+- [ **➕** ] Politique de sécurité du contenu (CSP) stricte par empreintes et Trusted Types
+- [ **➕** ] Tableau de bord : stockage, matériel, sauvegardes et sécurité en un coup d'œil
+- [ **➕** ] Section Sécurité : mises à jour Windows, redémarrage en attente, Defender, pare-feu, SMBv1, RDP/NLA, UAC
+- [ **➕** ] Disques physiques (Storage), état des grappes RAID et du châssis OpenManage
+- [ **➕** ] Historique de fiabilité : indice de stabilité et incidents des 30 derniers jours
+- [ **➕** ] Mode sombre automatique, mise en page adaptée à l'impression
+- [ **➕** ] Paramètres `-Pdf`, `-NoOpen`, `-OutputDirectory`, `-SpeedTest`, `-Update`, `-PassThru`
+- [ **➕** ] Alerte si le dossier d'installation est modifiable par un compte non administrateur
+- [ **🔧** ] Collecte parallèle : rapport environ 3 fois plus rapide
+- [ **🔧** ] Installation dans `%ProgramFiles%\MonIT` (ACL restreintes) au lieu de `C:\Exploitation\MonIT`
+- [ **🔧** ] Rapports conservés dans `%LOCALAPPDATA%\MonIT\Rapports` (30 derniers)
+- [ **🔧** ] Mises à jour : notification uniquement, installation sur demande (`-Update`) depuis une release vérifiée par SHA-256 ; plus d'exécution de code depuis `master` à chaque lancement
+- [ **🔧** ] Le test de débit devient optionnel (`-SpeedTest`) : il n'accepte plus la licence Ookla sans le dire
+- [ **🔧** ] OpenManage interrogé en lecture seule (plus de modification du séparateur `omconfig`)
+- [ **🔧** ] Données transmises en JSON échappé (plus de JSON construit par concaténation)
+- [ **❌** ] Téléchargement automatique du PDF à l'ouverture (remplacé par le bouton « Imprimer / PDF » et `-Pdf`)
+- [ **❌** ] Exécutables `MonIT.exe`, `tiny.exe` et `speedtest.exe` embarqués
+
+---
+
 ### [1.8] - 08/07/2022
 
 - [ **🔧** ] Remplacement de "Veeam" par "Veeam Agent"
